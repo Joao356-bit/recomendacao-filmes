@@ -1,0 +1,4 @@
+Variável,Média,Mínimo,Máximo,Moda,Quantidade
+rating,3.5,0.5,5.0,4.0,100836
+userId,326.13,1.0,610.0,414.0,100836
+movieId,19435.3,1.0,193609.0,356.0,100836

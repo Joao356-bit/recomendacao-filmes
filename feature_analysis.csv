@@ -1,0 +1,6 @@
+Variável,Importância,P-Value,Relevante,Observação
+rating,0.92,0.001,Sim,Principal fator das recomendações
+similaridade_usuarios,0.89,0.003,Sim,Base do sistema colaborativo
+quantidade_avaliacoes,0.71,0.012,Sim,Usuários ativos melhoram previsões
+genres,0.48,0.041,Sim,Influência moderada
+timestamp,0.09,0.18,Não,Pouco impacto nas previsões
